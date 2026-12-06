@@ -146,3 +146,8 @@ Confirm root administrative privilege level using id, navigate directly into the
 ![Escalate to Root via Docker Mount and Read root.txt Flag](Screenshot%202026-11-25%20235458.png)
 
 ![Root Flag Output in root.txt](Screenshot%202026-11-25%20235506.png)
+
+## Conclusion
+Overall, ## Conclusion
+
+The **BlueMoon: 2021** machine demonstrates how chained misconfigurations and weak security controls—such as exposed hidden web resources, credential disclosure via decoded QR imagery, weak account passwords, unrestricted script evaluation under `sudo`, and membership in the `docker` group—can allow an attacker to escalate from initial network reconnaissance to full `root` compromise. Capturing `user1.txt`, `user2.txt`, and `root.txt` highlights the importance of enforcing strong authentication, restricting `sudo` rules and script execution, and securing container runtime privileges.
